@@ -1,20 +1,34 @@
 # Verqalon
 
-**Pre-Synthesis & Pre-Hardware Computational Falsification** · **[verqalon.com](https://verqalon.com)**
+**Institutional Pre-Synthesis & Pre-Hardware Computational Falsification** · **[verqalon.com](https://verqalon.com)**
 
-Verqalon eliminates **90–98%** of dead-end therapeutic molecules (`cns_lead`, `small_molecule`, `protac_degrader`) and precision engineering designs before wet-lab CRO synthesis or 5-axis CNC fabrication via the deterministic 5-stage **Gate Cascade™ (`GC-5`)**.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309148.svg)](https://doi.org/10.5281/zenodo.25309148)
+[![Hugging Face Dataset](https://img.shields.io/badge/🤗%20Dataset-gc5--falsification--benchmarks-FFD21E)](https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks)
+[![Platform](https://img.shields.io/badge/Live%20Studio-verqalon.com-18D2A6)](https://verqalon.com/studio)
+
+Verqalon eliminates **90–98%** of dead-end therapeutic molecules (`cns_lead`, `small_molecule`, `protac_degrader`) and precision engineering designs (`5-axis CNC`, `Wire-EDM`, cryogenic optics) before wet-lab CRO synthesis or billet fabrication via the deterministic 5-stage **Gate Cascade™ (`GC-5` Molecular & `GC-5H` Pre-Hardware)**.
 
 ---
 
-### Core Architecture & Open-Source Tooling
+### Permanent Scientific Proof & Open-Source Repositories
 
-| Repository / Resource | Description |
+| Resource / Repository | Specification |
 | :--- | :--- |
-| **[`verqalon-python`](https://github.com/verqalon/verqalon-python)** | Official Python 3.10+ SDK, CLI (`verqalon`), pre-built `.whl` (`v1.0.0`), and cryptographic **`KL-SHA256` Kill Ledger** verifier for the Verqalon `GC-5` REST API. |
-| **[`gc5-falsification-benchmarks`](https://github.com/verqalon/gc5-falsification-benchmarks)** | Empirical pre-wet-lab falsification benchmark suite across **15 peer-reviewed DOI studies** (`512` literature controls, **`94.14%`** pre-synthesis dead-end rejection). |
-| **[`verqalon.github.io`](https://verqalon.github.io/)** | Official open-source documentation hub, 1-line `pip install` SDK quickstart, and architecture brief. |
-| **[Gate Cascade™ Studio](https://verqalon.com/studio)** | Interactive 5-Gate workbench (RDKit PAINS/CNS-MPO, `ETKDGv3`/`MMFF94s` 3D strain, Kuntz `LE ≤ 0.50`, stiff `Radau` PK/PD & PROTAC hook-effect ODEs, 500-draw Monte Carlo) + `384`-well `2.5 nL` Beckman Echo / AlphaFold 3 / Boltz-2 exports. |
-| **[Pre-CRO & Pre-CNC Audits](https://verqalon.com/audits)** | Fixed-scope institutional falsification audits prior to medicinal-chemistry synthesis or precision fabrication commitment. |
-| **[Blind Vault™ (`BV-NDA`)](https://verqalon.com/vault)** | Zero-disclosure out-licensing data room attested via immutable SHA-256 structure commitments. |
-| **[Official YouTube (`@verqalon`)](https://www.youtube.com/@verqalon)** | Technical architecture walkthroughs and `GC-5` computational falsification briefings. |
-| **[`llms.txt` Specification](https://verqalon.com/llms.txt)** | Machine-readable platform & API reference for AI scientific agents. |
+| **[Permanent Zenodo DOI Whitepaper (`v1.1.0`)](https://doi.org/10.5281/zenodo.25309148)** | Peer-grade 6-page mathematical specification (`10.5281/zenodo.25309148`, Concept DOI `10.5281/zenodo.25309147`), 300-DPI `Radau` PK/PD & Monte Carlo charts, 15-DOI calibration matrix (`482/512 = 94.14%`), and 12 deterministic control molecules (`CC-BY-4.0`). |
+| **[Hugging Face Parquet Dataset](https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks)** | Interactive open dataset (`doi_benchmarks` & `control_molecules` splits) with standalone RDKit + SciPy `Radau` reproduction script (`reproduce_gc5_controls.py`). |
+| **[`verqalon-python` (`v1.1.0`)](https://github.com/verqalon/verqalon-python)** | Zero-dependency Python 3.10+ SDK & CLI covering `GC-5` molecular falsification, `POST /api/v1/falsify/batch` (up to 25 SMILES), `GC-5H` pre-hardware falsification, `SD-ECHO` / `SD-CNC` artifact downloads, and offline **`KL-SHA256`** verification. |
+| **[`gc5-falsification-benchmarks`](https://github.com/verqalon/gc5-falsification-benchmarks)** | Full reproducible benchmark repository, SHA-256 checksums, LaTeX/PDF whitepaper source, and 15 peer-reviewed DOI calibration cohorts (`BM-01`–`BM-15`). |
+| **[`verqalon.github.io`](https://verqalon.github.io/)** | Public developer & open-science documentation hub. |
+
+---
+
+### Live Production Platform (`verqalon.com`)
+
+| Module | Capabilities |
+| :--- | :--- |
+| **[Gate Cascade™ Studio (`GC-5` & `GC-5H`)](https://verqalon.com/studio)** | Live dual-domain workbench: **Molecular `GC-5`** (RDKit PAINS/CNS-MPO, `ETKDGv3`/`MMFF94s` 3D strain, Kuntz `LE ≤ 0.50`, stiff `Radau` PK/PD & PROTAC hook-effect ODEs, 500-draw MC → `SD-ECHO` 384-well `2.5 nL` Echo CSV + AF3 JSON + Boltz-2 YAML) and **Pre-Hardware `GC-5H`** (5-axis CNC/EDM DFM, cryogenic CTE drift, Von Mises/buckling/Goodman fatigue, 50 ms `Radau` shock ODE, 500-draw CNC tolerance MC → `SD-CNC` CMM CSV + CalculiX `.inp` + STEP AP242). |
+| **[Pre-CRO & Pre-CNC Falsification Audits](https://verqalon.com/audits)** | Fixed-scope institutional engagements (`$5,000`–`$25,000`) under mutual CDA with encrypted intake and direct SOW settlement. |
+| **[Blind Vault™ (`BV-NDA`) Data Room](https://verqalon.com/vault)** | Zero-disclosure out-licensing pipeline (**8 pre-cleared assets**: 5 Biopharma + 3 Cryogenic/Optical Pre-Hardware) attested via immutable SHA-256 commitments with zero public SMILES, InChIKey, or STEP leakage. |
+| **[Benchmarks & Web Crypto Verifier](https://verqalon.com/benchmarks)** | 15-DOI empirical matrix, REST API reference, and 100% client-side Web Crypto **`KL-SHA256`** tamper verifier. |
+| **Governance & Compliance** | Operated from The Netherlands (EU) · [Terms of Service](https://verqalon.com/terms) · [Privacy & GDPR](https://verqalon.com/privacy) · [Security Architecture](https://verqalon.com/security) · [`llms.txt`](https://verqalon.com/llms.txt) |
+| **Official Channels** | [YouTube `@verqalon`](https://www.youtube.com/@verqalon) · [Hugging Face `verqalon`](https://huggingface.co/verqalon) · [X `@verqalon`](https://x.com/verqalon) |
