@@ -8,6 +8,16 @@
 
 Verqalon eliminates **90–98%** of dead-end therapeutic molecules (`cns_lead`, `small_molecule`, `protac_degrader`) and precision engineering designs (`5-axis CNC`, `Wire-EDM`, cryogenic optics) before wet-lab CRO synthesis or billet fabrication via the deterministic 5-stage **Gate Cascade™ (`GC-5` Molecular & `GC-5H` Pre-Hardware)**.
 
+### 4K Technical Demos & Instant Pre-Synthesis / Pre-CNC Audits
+
+- **4K UHD Cinema Walkthroughs (YouTube `@verqalon`):** [Brand Flagship (4K)](https://youtu.be/ZNbRuURaHno) · [`GC-5` Molecular Engine (4K)](https://youtu.be/KRRROKXA2HQ) · [`GC-5H` Pre-Hardware FEA/CNC (4K)](https://youtu.be/NS4zVNBPkBg) · [Blind Vault™ IP Portfolio (4K)](https://youtu.be/hNxj2GMqKbk)
+- **40-Drug FDA Clinical Holdout Benchmark:** `90.5%` sensitivity on FDA-withdrawn drugs · `100%` pass on clinical controls · `0.968` ROC-AUC (`KL-SHA256` signed kill ledgers + `384-well` `2.5 nL` Echo CSV + AF3 JSON + Boltz-2 YAML).
+- **Try Live or Order Instant Audit (Corporate Card / Instant Checkout):**
+  - **Free Interactive Sandbox:** [verqalon.com/#studio](https://verqalon.com/#studio)
+  - **Express 25-Candidate Kill Report (`$299` one-time, 24h):** [Instant Checkout](https://buy.polar.sh/polar_cl_CU6lo24NgbZXVz3zKZleqpWO8zTs6qKCkpUbR0iLl66)
+  - **Rapid 100-Candidate Pre-CRO / Pre-CNC Audit (`$999` one-time, 48h):** [Instant Checkout](https://buy.polar.sh/polar_cl_c2XBoEz7o2POnfAFmZ2q3EQpZkzP6q0tFW5gd4Wb7ig)
+  - **Self-Serve `GC-5` / `GC-5H` REST API (`$49/mo` Explorer · `$299/mo` Lab):** [Explorer `$49/mo`](https://buy.polar.sh/polar_cl_9rFjDZNWMf8PewtSvuUK2I18C8kYpXF1NwgEH04PhIj) · [Lab `$299/mo`](https://buy.polar.sh/polar_cl_OVnmHLt5dBriSMim1j6hfOXwnWyqu8JJ4D9Dz3O7pjl)
+
 ---
 
 ### Permanent Scientific Proof & Open-Source Repositories
